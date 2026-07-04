@@ -1,0 +1,19 @@
+{
+    "name": "aural-functions",
+    "version": "1.0.0",
+    "private": true,
+    "main": "index.js",
+    "engines": {
+        "node": "20"
+    },
+    "scripts": {
+        "serve": "firebase emulators:start --only functions,hosting",
+        "deploy": "firebase deploy --only functions,hosting"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "firebase-admin": "^12.1.0",
+        "firebase-functions": "^5.0.1",
+        "stripe": "^18.0.0"
+    }
+}
